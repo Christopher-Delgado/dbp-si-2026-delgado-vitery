@@ -15,7 +15,7 @@
 
 1. Clonar el repositorio:
 ```bash
-git clone [https://github.com/Christopher-Delgado/dbp-si-2026-delgado-vitery.git](https://github.com/Christopher-Delgado/dbp-si-2026-delgado-vitery.git)
+git clone https://github.com/Christopher-Delgado/dbp-si-2026-delgado-vitery.git
 ```
 
 2. Entrar a la carpeta del proyecto (ejemplo con `delgado`):
@@ -28,3 +28,4 @@ cd dbp-si-2026-delgado-vitery/delgado/clase10-mi-primer-backend
 npm install
 node server.js
 ```
+
